@@ -1,0 +1,776 @@
+
+/* =========================================
+   NARENDRA MODI - PARTY SERVICES
+   SAFFRON | WHITE | GREEN
+========================================= */
+
+.custom-page-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  /* padding: 30px 18px 72px; */
+  padding: 2% 5%;
+  color: #142b45;
+  background: #fffdf9;
+}
+
+.custom-page-wrap * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.custom-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  padding: 52px clamp(22px, 5vw, 64px);
+  background: linear-gradient(
+    120deg,
+    #fff1df 0%,
+    #fffaf3 65%,
+    #eef7ed 100%
+  );
+  color: #142b45;
+  border: 1px solid #f0dfca;
+  border-bottom: 4px solid #138808;
+  box-shadow: 0 8px 25px rgba(20, 43, 69, 0.05);
+}
+
+.custom-hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 7px;
+  height: 100%;
+  background: #ff9933;
+}
+
+.custom-hero span,
+.custom-heading small {
+  font-size: 12px;
+  letter-spacing: 0.13em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #138808;
+}
+
+.custom-hero h1 {
+  font-size: clamp(30px, 4vw, 49px);
+  margin: 12px 0;
+  color: #142b45;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.custom-hero p {
+  max-width: 700px;
+  line-height: 1.8;
+  color: #596b78;
+  opacity: 1;
+}
+
+/* =========================================
+   SEARCH TOOLBAR
+========================================= */
+
+.custom-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.custom-toolbar input {
+  border: 1px solid #e3d9cc;
+  border-radius: 10px;
+  padding: 13px;
+  min-width: min(380px, 100%);
+  background: #ffffff;
+  color: #142b45;
+  outline: none;
+  font: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.custom-toolbar input:focus {
+  border-color: #ff9933;
+  box-shadow: 0 0 0 3px rgba(255, 153, 51, 0.13);
+}
+
+.custom-toolbar input::placeholder {
+  color: #89949c;
+}
+
+/* =========================================
+   CATEGORY FILTERS
+========================================= */
+
+.custom-categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0 23px;
+}
+
+.custom-categories button {
+  border: 1px solid #e7d9c8;
+  background: #ffffff;
+  color: #263b4d;
+  padding: 9px 15px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.custom-categories button:hover {
+  border-color: #ff9933;
+  color: #d96e0b;
+}
+
+.custom-categories button.selected {
+  background: #138808;
+  border-color: #138808;
+  color: #ffffff;
+}
+
+/* =========================================
+   SERVICE GRID
+========================================= */
+
+.custom-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.custom-card {
+  min-width: 0;
+  border: 1px solid #eee5da;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(20, 43, 69, 0.055);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 13px 28px rgba(20, 43, 69, 0.11);
+}
+
+/* SERVICE IMAGE */
+
+.custom-card-picture {
+  aspect-ratio: 16 / 10;
+  background: #fff1df;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #138808;
+  overflow: hidden;
+}
+
+.custom-card-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.35s ease;
+}
+
+.custom-card:hover .custom-card-picture img {
+  transform: scale(1.04);
+}
+
+/* SERVICE CARD CONTENT */
+
+.custom-card > div {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.custom-card small,
+.custom-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #687987;
+}
+
+.custom-card h2 {
+  font-size: 20px;
+  margin: 0;
+  color: #142b45;
+  font-weight: 800;
+}
+
+.custom-card p {
+  color: #647484;
+  line-height: 1.65;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0;
+}
+
+.custom-card strong {
+  color: #138808;
+}
+
+/* VIEW DETAILS */
+
+.custom-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 750;
+  color: #138808;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.custom-link:hover {
+  color: #e87516;
+}
+
+/* EMPTY RESULTS */
+
+.custom-empty {
+  padding: 60px;
+  text-align: center;
+  color: #687987;
+  background: #fffaf3;
+  border: 1px dashed #e7d9c8;
+  border-radius: 12px;
+}
+
+/* =========================================
+   COMPACT GRID LAYOUT
+========================================= */
+
+.custom-grid.compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.custom-grid.compact .custom-card {
+  flex-direction: row;
+  min-height: 180px;
+}
+
+.custom-grid.compact .custom-card-picture {
+  flex: 0 0 40%;
+  aspect-ratio: auto;
+}
+
+/* =========================================
+   SERVICE DETAIL PAGE
+========================================= */
+
+.custom-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 22px;
+  color: #138808;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.custom-back:hover {
+  color: #e87516;
+}
+
+.custom-heading {
+  margin-bottom: 25px;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #f0dfca;
+  border-bottom: 4px solid #138808;
+  background: linear-gradient(110deg, #fff1df, #fffaf3);
+}
+
+.custom-heading h1 {
+  font-size: clamp(29px, 4vw, 44px);
+  line-height: 1.15;
+  margin: 10px 0;
+  color: #142b45;
+}
+
+.custom-heading p {
+  color: #627385;
+  max-width: 760px;
+  line-height: 1.65;
+}
+
+.custom-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+
+/* ACTION BUTTONS */
+
+.custom-heading button,
+.custom-inquiry-aside button,
+.custom-modal form button {
+  background: #e87516;
+  border: 0;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 13px 18px;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.custom-heading button:hover,
+.custom-inquiry-aside button:hover,
+.custom-modal form button:hover {
+  background: #138808;
+}
+
+/* =========================================
+   DETAIL GRID
+========================================= */
+
+.custom-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr);
+  align-items: start;
+  gap: 30px;
+}
+
+.custom-detail-grid.wide {
+  grid-template-columns: 1fr;
+}
+
+.custom-detail-grid.wide .custom-inquiry-aside {
+  position: static;
+}
+
+/* MAIN IMAGE */
+
+.custom-main-img {
+  border-radius: 15px;
+  background: #fff1df;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-main-img img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* IMAGE THUMBNAILS */
+
+.custom-thumbs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-top: 12px;
+  padding-bottom: 4px;
+}
+
+.custom-thumbs button {
+  flex: 0 0 92px;
+  height: 72px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 9px;
+  border: 3px solid transparent;
+  cursor: pointer;
+  background: #fffaf3;
+}
+
+.custom-thumbs button.selected {
+  border-color: #138808;
+}
+
+.custom-thumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================
+   DETAIL CONTENT
+========================================= */
+
+.custom-content-section {
+  border-bottom: 1px solid #eee5da;
+  padding: 22px 0;
+}
+
+.custom-content-section h2 {
+  margin: 0 0 13px;
+  font-size: 22px;
+  color: #142b45;
+}
+
+.custom-content-section p {
+  white-space: pre-line;
+  line-height: 1.8;
+  color: #536677;
+}
+
+.custom-content-section li {
+  padding: 4px 0;
+  color: #536677;
+}
+
+.custom-content-section li::marker {
+  color: #138808;
+}
+
+/* VIDEOS */
+
+.custom-videos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.custom-videos video {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* =========================================
+   SERVICE FACTS
+========================================= */
+
+.custom-card-facts {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #476678;
+}
+
+.custom-card-facts span {
+  border-radius: 6px;
+  background: #fff5e9;
+  padding: 3px 7px;
+}
+
+.custom-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.custom-specifications div {
+  padding: 11px;
+  border: 1px solid #eee5da;
+  border-radius: 10px;
+  background: #fffaf3;
+}
+
+.custom-specifications b {
+  color: #142b45;
+}
+
+/* =========================================
+   INQUIRY PANEL
+========================================= */
+
+.custom-inquiry-aside {
+  background: #fff8ef;
+  border: 1px solid #f0dfca;
+  border-top: 4px solid #ff9933;
+  border-radius: 15px;
+  padding: 25px;
+  position: sticky;
+  top: 100px;
+}
+
+.custom-inquiry-aside h2 {
+  font-size: 21px;
+  color: #142b45;
+}
+
+.custom-inquiry-aside p {
+  line-height: 1.7;
+  color: #5c6e7c;
+}
+
+/* =========================================
+   INQUIRY MODAL
+========================================= */
+
+.custom-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-modal {
+  position: relative;
+  width: min(620px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  border-top: 4px solid #ff9933;
+}
+
+.custom-modal h2 {
+  color: #142b45;
+}
+
+.custom-modal .custom-close {
+  position: absolute;
+  right: 19px;
+  top: 12px;
+  border: 0;
+  background: transparent;
+  font-size: 30px;
+  cursor: pointer;
+  color: #142b45;
+}
+
+.custom-modal form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.custom-modal label {
+  display: grid;
+  gap: 5px;
+  font-weight: 600;
+  font-size: 13px;
+  color: #142b45;
+}
+
+.custom-modal label:has(textarea) {
+  grid-column: 1 / -1;
+}
+
+.custom-modal input,
+.custom-modal textarea {
+  font: inherit;
+  padding: 11px;
+  border: 1px solid #e3d9cc;
+  border-radius: 9px;
+  min-width: 0;
+  color: #142b45;
+  background: #fffdf9;
+  outline: none;
+}
+
+.custom-modal input:focus,
+.custom-modal textarea:focus {
+  border-color: #ff9933;
+  box-shadow: 0 0 0 3px rgba(255, 153, 51, 0.12);
+}
+
+.custom-modal textarea {
+  min-height: 85px;
+}
+
+.custom-modal form button,
+.custom-modal form > p {
+  grid-column: 1 / -1;
+}
+
+.custom-modal > p {
+  color: #687987;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   ADMIN BUILDER STYLES
+   FUNCTIONALITY PRESERVED
+========================================= */
+
+.builder-help {
+  font-size: 13px;
+  color: #667785;
+  line-height: 1.55;
+}
+
+.builder-row,
+.builder-section-row {
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #eee5da;
+  border-radius: 13px;
+  display: grid;
+  gap: 10px;
+  background: #fffaf3;
+}
+
+.builder-actions,
+.builder-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  align-items: center;
+}
+
+.builder-actions button {
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.builder-row label,
+.builder-section-row label {
+  min-width: 0;
+}
+
+/* =========================================
+   CUSTOM ADMIN-MANAGED FIELDS
+========================================= */
+
+.custom-user-fields:empty {
+  display: none;
+}
+
+.custom-long-field {
+  margin-top: 18px;
+}
+
+.custom-long-field h3 {
+  font-size: 1rem;
+  margin: 0 0 8px;
+  color: #142b45;
+}
+
+.custom-long-field p {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  color: #536677;
+  line-height: 1.8;
+}
+
+.custom-user-fields p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+  .custom-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .custom-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-inquiry-aside {
+    position: static;
+  }
+
+  .custom-grid.compact {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 560px) {
+  .custom-page-wrap {
+    padding: 22px 14px 55px;
+  }
+
+  .custom-hero {
+    padding: 35px 22px;
+    border-radius: 13px;
+  }
+
+  .custom-hero h1 {
+    font-size: 30px;
+  }
+
+  .custom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .custom-toolbar input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .custom-grid.compact .custom-card {
+    flex-direction: column;
+  }
+
+  .custom-grid.compact .custom-card-picture {
+    aspect-ratio: 16 / 10;
+  }
+
+  .custom-specifications {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-modal form {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-modal {
+    padding: 22px;
+  }
+
+  .custom-videos {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-modal form button,
+  .custom-modal form > p {
+    grid-column: 1;
+  }
+
+  .custom-modal label:has(textarea) {
+    grid-column: 1;
+  }
+
+  .custom-empty {
+    padding: 35px 15px;
+  }
+}
